@@ -1,0 +1,14 @@
+{
+  "name": "DIALNET",
+  "description": "Ping, traceroute, DNS, whois and more on animated ANSI screens, and /SIP caller ID for IP addresses, for The Major BBS v10",
+  "version": "0.1.0",
+  "tag": "DIALNET-v0.1.0",
+  "published": "2026-12-28",
+  "setup": "https://github.com/Dialsoft/dialnet-releases/releases/download/DIALNET-v0.1.0/DIALNET-v0.1.0-Setup.exe",
+  "setup_size": 376268,
+  "zip": "https://github.com/Dialsoft/dialnet-releases/releases/download/DIALNET-v0.1.0/DIALNET-v0.1.0.zip",
+  "zip_size": 111337,
+  "release": "https://github.com/Dialsoft/dialnet-releases/releases/tag/DIALNET-v0.1.0",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialnet-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialnet-releases/main/INSTALL.TXT"
+}
