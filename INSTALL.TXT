@@ -1,0 +1,64 @@
+DIALNET  Network Tools for The Major BBS v10               Install Guide v0.1.0
+==============================================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Run DIALNET-v0.1.0-Setup.exe and check the folder (C:\BBSV10).
+   If Windows says "Windows protected your PC", that is because the file is
+   new and unsigned: click "More info", then "Run anyway".
+3. Start the BBS and look for DIALNET LOADED in the audit trail.
+4. Log on as Sysop and type /NET at a menu, or /SIP to see your own IP address.
+
+ZIP
+Shut the BBS down, unzip into C:\BBSV10 keeping folders, start the BBS.
+
+IF DIALNET LOADED IS NOT IN THE AUDIT TRAIL
+DIALNET asks the BBS to load it without a menu page.  If yours does not, add a
+module page for "DIALNET Network Tools" anywhere in the Menu Tree and restart.
+(The page is a good idea anyway: choosing it opens the tools.)
+
+WHO CAN USE IT
+Only holders of the SYSOP key, as delivered.  For anybody else the commands do
+not exist.  To open the tools to callers, set USEKEY to NONE on the Settings
+page; for /SIP (their own address only) set SIPKEY to NONE.
+
+WHAT TO TYPE
+    /NET                       the menu with all tools
+    /PING example.com          is it there, and how fast?
+    /TRACERT example.com       which way, and where is it slow?
+    /NSLOOKUP example.com      addresses, mail servers and more
+    /NSLOOKUP example.com MX   only one kind
+    /WHOIS example.com         who registered it?
+    /SIP                       my own IP address
+
+CALLER ID (holders of the key in CIDKEY; SYSOP as delivered)
+    /SIP Joe                   Joe's address, provider and country
+    /SIP ALL                   everybody online
+    /SIP LOG                   the newest calls
+    /SIP ON                    tell me whenever somebody logs on
+    /SIP OFF                   stop telling me
+    /SIP ?                     this list
+
+SETTINGS (sysops)
+/NET, then S.  Every setting has an explanation, and changes work at once.
+They are kept in DIALNET\DIALNET.CFG.  The options in CNF are the starting
+values.
+
+GOOD TO KNOW
+- The tools need ANSI on and an 80x24 screen or bigger.  /SIP works without.
+- Sysops can test the BBS's own network too.  Callers you let in can't
+  (LANOK), and can only check ports on their own address (PORTKEY).
+- Pages wait while a caller uses the tools; the sender is told so (PAGES).
+- Provider and country come from Team Cymru's free public service, which is
+  asked by DNS about each address.  OWNER = NO turns that off.
+- Ping needs no change in Windows Firewall for going out.
+- Lookups use the name servers of this Windows PC.  Set DNS1 to use another,
+  for example if PCs of your own network should not be found by name.
+- Addresses are the old kind (IPv4), as the BBS itself only takes those calls.
+- Callers who come through a gateway on this PC all show the gateway's
+  address (127.0.0.1).
+- Logs: DIALNET\DIALCALL.LOG (calls) and DIALNET\DIALTEST.LOG (tests).
+
+REMOVE IT
+Shut the BBS down and run C:\BBSV10\DIALNET\DIALUNIN.EXE.
